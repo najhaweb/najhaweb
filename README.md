@@ -29,19 +29,6 @@ Restaurant discovery, food ratings, reward points and partner offers. Includes c
 
 ---
 
-### 📚 Immanuel USA — Ministry Website & LMS
-
-Responsive website and learning portal with registration, authentication, course dashboards, lessons, video and PDF content, and administration tools.
-
-![PHP](https://img.shields.io/badge/PHP-777BB4?logo=php&logoColor=white)
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?logo=mysql&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black)
-![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?logo=tailwindcss&logoColor=white)
-
-**[🌐 Live Website](https://immanuelusa.org/)**
-
----
-
 ## Other Projects
 
 | Project | Description | Website |
